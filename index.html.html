@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basketball Coach Banner</title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:80px;
+}
+
+.flyer{
+    max-width:1900px;
+    margin:auto;
+    background:#fff;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+/* TOP SECTION */
+
+.top-section{
+    display:flex;
+    min-height:30px;
+}
+
+.left-content{
+    flex:1;
+    background:#050505;
+    color:white;
+    padding:20px;
+    position:relative;
+}
+
+.logo{
+    color:#ff6a00;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.left-content h1{
+    font-size:50px;
+    line-height:0.9;
+}
+
+.left-content h1 span{
+    color:white;
+    font-weight:700;
+}
+
+.left-content h1 strong{
+    color:#ff6a00;
+}
+
+.left-content h2{
+    margin-top:10px;
+    letter-spacing:7px;
+    font-size:20px;
+    font-weight:300;
+}
+
+.tagline{
+    margin-top:10px;
+    font-size:18px;
+    color:#ddd;
+}
+
+.tagline span{
+    color:#ff6a00;
+    font-weight:bold;
+}
+
+.features{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+}
+
+.features div{
+    text-align:center;
+}
+
+.features i{
+    color:#ff6a00;
+    font-size:10px;
+    display:block;
+    margin-bottom:5px;
+}
+/* BOTTOM SECTION */
+
+.bottom-section{
+    display:flex;
+    min-height:300px;
+}
+.hero {
+  position:relative;
+  width: 100%;
+  height: 500px;
+  background-color: url("Paul.jpeg") no-repeat center center/cover;
+
+  /* IMAGE EN FOND */
+  background-image: url("Paul.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-container{
+    width: 90%;
+    height: 10%;
+    object-fit:cover;
+}
+
+/* FILTRE (optionnel pour mieux lire le texte) */
+.hero::before {
+  content: "relative";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5); /* assombrit l’image */
+}
+
+/* TEXTE DEVANT */
+.content {
+  position:absolute;
+  text-align: center;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.4); /* optional dark overlay */
+  padding: 40px;
+  border-radius: 10px;
+  transform: translate(-50%,-50%);
+}
+
+.offer{
+    flex:1;
+    padding:20px;
+    color: #f4f4f4;
+}
+
+.offer h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.offer h2 span{
+    color:#fd6c04;
+
+}
+
+.offer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.offer ul{
+    list-style:none;
+}
+
+.offer li{
+    margin-bottom:8px;
+    position:relative;
+    padding-left:13px;
+}
+
+.offer li::before{
+    content:"✔";
+    color:#ff6a00;
+    position:absolute;
+    left:0;
+}
+
+.levels{
+    margin-top:10px;
+    border:4px solid #030303;
+    display:inline-block;
+    padding:9px 10px;
+    font-weight:bold;
+}
+
+.levels span{
+    display:block;
+    color:#f26a08;
+    margin-top:2px;
+
+}
+
+.contact{
+    flex:1;
+    background:#0b0b0b;
+    color:white;
+    padding:18px;
+}
+
+.contact h2{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.contact h2 span{
+    color:#ff6a00;
+}
+
+.info p{
+    margin-bottom:10px;
+    font-size:15px;
+}
+
+.info i{
+    color:#ff6a00;
+    width:10px;
+}
+
+.socials{
+    margin-top:10px;
+}
+
+.socials i{
+    font-size:12px;
+    margin-right:10px;
+    color:#ff6a00;
+    cursor:pointer;
+}
+a {
+      color: orange; /* link color */
+      text-decoration: none; /* optional: remove underline */
+    }
+
+    a:hover {
+      color: darkorange; /* color when hovered */
+    }
+    
+.register-btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff5a00;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(255,90,0,0.4);
+}
+
+.quote{
+    margin-top:10px;
+    font-size:15px;
+    font-weight:bold;
+}
+
+.quote span{
+    color:#ff6a00;
+    @media(max-width:900px){}
+}
+    
+    .top-section,
+    
+    .bottom-section{
+        flex-direction:column;
+    }
+
+    .left-content h1{
+        font-size:40px;
+    }
+
+    .offer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .features{
+        flex-wrap:wrap;
+        gap:10px;
+    }
+    </style>
+</head>
+<body>
+
+<div class="flyer">
+
+    <!-- TOP SECTION -->
+    <section class="top-section">
+
+        <div class="left-content">
+            <div class="logo">
+                <i class="fa-solid fa-basketball"></i>
+            </div>
+
+            <h1>
+                <span>PERSONAL</span><br>
+                <strong>BASKETBALL</strong>
+            </h1>
+
+            <h2>COACH</h2>
+
+            <p class="tagline">
+                DEVELOP YOUR POTENTIAL.<br>
+                <span>ONE SHOT AT A TIME.</span>
+            </p>
+
+            <div class="features">
+                <div>
+                    <i class="fa-solid fa-bullseye"></i>
+                    <span>Focus</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Improve</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Perform</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-shield"></i>
+                    <span>Succeed</span>
+                </div>
+            </div>
+        </div>
+
+        
+
+    </section>
+
+    <!-- BOTTOM SECTION -->
+    <section class="bottom-section">
+
+        <div class="hero">
+        <div class="offer">
+            <h2>WHAT <span>I OFFER</span></h2>
+
+            <div class="offer-grid">
+                <ul>
+                    <li>Individual Training</li>
+                    <li>Shooting Development</li>
+                    <li>Ball Handling</li>
+                    <li>Finishing & Scoring</li>
+                    <li>Footwork & Agility</li>
+                </ul>
+
+                <ul>
+                    <li>Strength & Conditioning</li>
+                    <li>Basketball IQ</li>
+                    <li>Video Analysis</li>
+                    <li>Confidence & Mindset</li>
+                    <li>Customized Programs</li>
+                </ul>
+            </div>
+
+            <div class="levels">
+                ALL LEVELS WELCOME
+                <span>Youth • Teens • Adults</span>
+            </div>
+        </div>
+        </div>
+
+        <div class="contact">
+
+            <h2>GET <span>IN TOUCH</span></h2>
+
+            <div class="info">
+                <p><i class="fa-solid fa-phone">phone:</i>+250 794413643</p>
+                <p><i class="fa-solid fa-envelope">email:</i> paulnkoulou@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot">location:</i> kigali, Rwanda</p>
+                <p><i class="fa-solid fa-globe"></i> <a href="Nkoulou paul.html" target="_blank">NPN369 BASKETBALL TRAINING</a></p>
+            </div>
+
+            <div class="socials">
+               <h6><i class="fab fa-Instagram">📸 <a href="https://www.instagram.com/nkouloupaul" target="_blank">Instagram:</a> @NKOULOUPAUL</p></i></h6>
+            </div>
+            <a href="https://wa.me/250794413643?text=Hello%20Coach,%20I%20would%20like%20to%20book%20a%20basketball%20training%20session."
+   target="_blank"
+   class="register-btn">BOOK NOW</a>
+            <div class="quote">
+                READ. REACT. PLAY SMART.<br>
+                <span>TRAIN HARD. STAY FOCUSED. BE UNSTOPPABLE.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>
